@@ -2,7 +2,6 @@
 <h1 align="center">Vesper Film Lab</h1>
 <p align="center">A modern darkroom for M-FILM · by ravionry</p>
 <p align="center"><a href="https://vesper-darkroom.pages.dev/">Open Vesper</a> · <a href="docs/installation.md">Installation</a> · <a href="CHANGELOG.md">Changelog</a></p>
-<p align="center"><img src="assets/branding/poster.png" width="420" alt="Vesper geometric mosaic poster"></p>
 
 ## About
 Vesper is an independently developed browser-based digital darkroom companion for [M-FILM by HNGSeries](https://github.com/HNGSeries/mfilm-canon-film-simulation).
